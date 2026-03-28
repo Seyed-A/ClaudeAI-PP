@@ -14,7 +14,7 @@ result back to your PC to play through your surround sound.
 | Device | OS | Browser |
 |--------|-----|---------|
 | Raspberry Pi 4B | Raspberry Pi OS Lite 64-bit | Chromium (headless, pre-installed) |
-| PC | Windows 11 | — |
+| PC | Windows 11 (Will extend soon) | — |
 
 ---
 
